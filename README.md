@@ -408,15 +408,13 @@ Elles permettent de présenter visuellement les résultats obtenus lors de l'ex�
 ---
 
 # 📌 Conclusion
-
 Ce projet représente un parcours pratique d'apprentissage de Python, allant des notions fondamentales jusqu'à la réalisation d'une application web interactive.
 
 L'organisation en modules permet de faciliter la compréhension, la maintenance et l'évolution du projet tout en conservant une documentation claire de chaque étape du travail.
-
 ---
-
 ## 👤 Auteur
+## Mibaraka Michael Ngombo - Etudiant Bac2/ Polytechnique/ Genie logiciel et informatique
 
-**Projet académique — UTC-Uvira**
+**Projet académique — UTC-Uvira 2025-2026**
 
 > *Apprendre la programmation par la pratique, construire des solutions et progresser vers des projets professionnels.*

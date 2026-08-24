@@ -1,44 +1,100 @@
-
 [
   {
     "nom": "Digestif en douceur",
-    "objectifs": ["Digestion", "Bien-être"],
-    "ingredients": ["Pomme", "Gingembre", "Citron"],
+    "objectifs": [
+      "Digestion",
+      "Bien-être"
+    ],
+    "ingredients": [
+      "Pomme",
+      "Gingembre",
+      "Citron"
+    ],
     "preparation": "Mixer la pomme avec un peu de gingembre et le jus d'un demi-citron. Boire frais.",
     "precautions": "À éviter en cas d'ulcère gastrique."
   },
   {
     "nom": "Boost d'énergie",
-    "objectifs": ["Énergie", "Vitalité"],
-    "ingredients": ["Banane", "Orange", "Carotte"],
+    "objectifs": [
+      "Énergie",
+      "Vitalité"
+    ],
+    "ingredients": [
+      "Banane",
+      "Orange",
+      "Carotte"
+    ],
     "preparation": "Presser l'orange, mixer avec la banane et la carotte râpée. Déguster immédiatement.",
     "precautions": "Peut être sucré naturellement, sans ajout de sucre."
   },
   {
     "nom": "Immunité renforcée",
-    "objectifs": ["Immunité", "Prévention"],
-    "ingredients": ["Kiwi", "Orange", "Gingembre", "Miel"],
+    "objectifs": [
+      "Immunité",
+      "Prévention"
+    ],
+    "ingredients": [
+      "Kiwi",
+      "Orange",
+      "Gingembre",
+      "Miel"
+    ],
     "preparation": "Mixer tous les ingrédients avec un peu d'eau. Ajouter le miel en fin de préparation.",
     "precautions": "Déconseillé aux personnes allergiques au kiwi."
   },
   {
     "nom": "Sommeil réparateur",
-    "objectifs": ["Sommeil", "Détente"],
-    "ingredients": ["Banane", "Lait végétal", "Cannelle"],
+    "objectifs": [
+      "Sommeil",
+      "Détente"
+    ],
+    "ingredients": [
+      "Banane",
+      "Lait végétal",
+      "Cannelle"
+    ],
     "preparation": "Mixer la banane avec le lait et une pincée de cannelle. Boire tiède le soir.",
     "precautions": "Peut être consommé sans crainte, même par les enfants."
   },
   {
     "nom": "Bien-être masculin",
-    "objectifs": ["Bien-être masculin", "Vitalité"],
-    "ingredients": ["Grenade", "Noix", "Eau de coco"],
+    "objectifs": [
+      "Bien-être masculin",
+      "Vitalité"
+    ],
+    "ingredients": [
+      "Grenade",
+      "Noix",
+      "Eau de coco"
+    ],
     "preparation": "Mixer les grains de grenade avec les noix et l'eau de coco. Filtrer si nécessaire.",
     "precautions": "Riche en antioxydants, à consommer avec modération."
   },
   {
     "nom": "Détox verte",
-    "objectifs": ["Détox", "Bien-être"],
-    "ingredients": ["Concombre", "Citron", "Menthe"],
+    "objectifs": [
+      "Détox",
+      "Bien-être"
+    ],
+    "ingredients": [
+      "Concombre",
+      "Citron",
+      "Menthe"
+    ],
+    "preparation": "Mixer tous les ingrédients avec de l'eau. Boire frais le matin.",
+    "precautions": "À consommer avec modération."
+  },
+  {
+    "nom": "Détox verte",
+    "objectifs": [
+      "Détox",
+      "Bien-être"
+    ],
+    "ingredients": [
+      "Concombre",
+      "Citron",
+      "Menthe"
+    ],
     "preparation": "Mixer tous les ingrédients avec de l'eau. Boire frais le matin.",
     "precautions": "À consommer avec modération."
   }

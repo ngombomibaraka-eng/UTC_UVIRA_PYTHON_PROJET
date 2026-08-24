@@ -1,0 +1,4 @@
+Ligne 1 : Bonjour Python
+Ligne 2 : Ceci est un fichier texte.
+Ligne 3 : Apprentissage des fichiers.
+Ligne 4 : Nouvelle ligne ajoutée.

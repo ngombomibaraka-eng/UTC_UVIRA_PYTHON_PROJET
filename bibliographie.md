@@ -1,7 +1,6 @@
 # 📚 Bibliographie et ressources utilisées
 
 ## Ressources Python
-
 1. **Documentation officielle Python**  
    https://docs.python.org/fr/3/
 
@@ -18,9 +17,12 @@
    https://realpython.com/
 
 ## Ressources du cours
-
 6. **Cours Python pour Débutant – UTC-Uvira**  
    Prof. Delphin B. Kyubwa, PhD / Ass. Ir. Isaya M'lela Pombo
+
+## 👤 Auteur
+    Mibaraka Michael Ngombo - Etudiant Bac2/ Polytechnique/ Genie logiciel et informatique
+
 
 ## Outils utilisés
 
